@@ -1,7 +1,7 @@
 url: https://app.datariesgos.com/validador/healthBatchCaller/healthChecks/health
-status: up
-code: 200
-responseTime: 154
-lastUpdated: 2026-12-26T00:14:05.948Z
+status: down
+code: 503
+responseTime: 47
+lastUpdated: 2026-12-26T06:12:50.079Z
 startTime: 2026-05-07T20:55:25.626Z
 generator: Upptime <https://github.com/upptime/upptime>
